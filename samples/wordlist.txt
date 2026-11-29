@@ -1,0 +1,5 @@
+password123
+admin
+flag_is_here
+letmein
+ctf_secret
