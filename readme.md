@@ -1,4 +1,4 @@
-# CTF LABS
+# OBSCURA
 
 **Toolkit Cryptography & Digital Forensics Multithreaded berbasis C++17**
 
@@ -10,7 +10,7 @@ Toolkit terminal untuk latihan challenge CTF kategori Cryptography dan Digital F
 
 ## Gambaran Umum
 
-CTF LABS menggabungkan tiga modul independen di balik satu menu terminal interaktif:
+OBSCURA menggabungkan tiga modul independen di balik satu menu terminal interaktif:
 
 | Modul | Kategori | Fungsi |
 |---|---|---|
